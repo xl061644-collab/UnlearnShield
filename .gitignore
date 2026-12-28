@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/cifar10/
+.DS_Store
